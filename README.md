@@ -2,6 +2,11 @@
 
 API REST desarrollada con Node.js, Express, Firebase Firestore y autenticación mediante JWT bajo arquitectura en capas para la gestión de insumos y repuestos eléctricos.
 
+## Despliegue en producción
+
+* **URL base:** https://node-electricidad-proyectofinal.vercel.app
+* **Listado de materiales:** https://node-electricidad-proyectofinal.vercel.app/api/materials
+
 ## Instalación y ejecución local
 
 1. Clonar el repositorio e instalar dependencias:
